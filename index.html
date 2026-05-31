@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodtymz Coffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>☕ Goodtymz Coffee ☕</h1>
+        <p>Brewing happiness, one cup at a time.</p>
+       
+        <button class="order-btn" onclick="openOrder()">Order Now</button>
+    </header>
+    <main>
+        <div class="card contact-card">
+            
+            <h2>Visit Us</h2>
+            <p><strong>📌 Location:</strong>Seattle, USA</p>
+            
+            <h2>Contact</h2>
+            <p><strong>📧 Email:</strong><a href="mailto:goodtymz@onionmail.org">goodtymz@onionmail.org </a></p>
+            <p>📞 Tel no.+1 203 555 456</p>
+
+            
+            <h2>Opening Hours</h2>
+            <p>⏰ Mon-Sat: 8:00AM-8:00PM</p>
+        </div>
+       <!--MENU SECTION-->
+       <section class="menu section">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Espresso</h3>
+                <p>Strong, bold shot of pure coffee</p>
+                <img src="espresso.png" alt="espresso.png">
+                <span class="price">$3.00</span>
+            </div>
+            <div class="menu-card">
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk and foam</p>
+                <img src="cappuccino.png" alt="">
+                <span class="price">$4.50</span>
+            </div>
+            <div class="menu-card">
+                <h3>Latte</h3>
+                <p>Smooth espresso with creamy milk</p>
+                <img src="latte.png" alt="">
+                <span class="price">$4.75</span>
+            </div>
+            <div class="menu-card">
+                <h3>Mocha</h3>
+                <p>Chocolate + espresso + steamed milk</p>
+                <img src="macho.png" alt="">
+                <span class="price">$5.00</span>
+            </div>
+            <div class="menu-card">
+                <h3>Cold Brew</h3>
+                <p>Slow-brewed for 12hours, super smooth</p>
+                <img src="cold.png" alt="">
+                <span class="price">$4.25</span>
+            </div>
+            <div class="menu-card">
+                <h3>Iced Americano</h3>
+                <p>Chilled espresso with cold water</p>
+                <img src="iced.png" alt="">
+                <span class="price">$3.75</span>
+            </div>
+        </div>
+       </section>
+    </main>
+    <div id="order-popup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closeOrder">&times;</span>
+            <h2>Place Your Order</h2>
+            <p>WhatsApp Us: <a href="https://wa.me/0768164162?text=Hi%20Goodtymz%20Coffee">+254768164162</a></p>
+            <p>Or Call:0768164162</p>
+
+        </div>
+    </div>
+    <script>
+        //Dark mode toggle
+        const toggle = document.getElementById('theme-toggle');
+        toggle.onclick=()=>{
+            document.body.classlist.toggle('dark');
+            toggle.textContent=document.body.classlist.contains('dark')?'☀Light Mode':'🌙Dark Mode';
+        }
+        //Order popup
+        
+        function closeOrder(){
+            document.getElementById('order-popup').style.display='none';
+
+        }
+        window.onclick=(e)=>{
+            if(e.target==document.getElementById('order-popup'))closeOrder();
+        }
+
+    </script>
+    <footer>© 2026 Goodtymz Coffee. All rights reserved.| Made with ❤ for coffee lovers
+
+    </footer> 
+</body>
+</html>
